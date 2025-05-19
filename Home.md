@@ -7,7 +7,7 @@
 
 
 #### **第一步：获取设备 ID**  
-1. 打开 Wavely 工具，进入 **「设置」→「设备信息」** 页面。  
+1. 打开 Wavely 工具，进入 **「设置」→「关于」** 页面。  
 2. 复制页面显示的 **设备 ID**（示例：`3675f101fee324b058afa4b34c51a5e80cf452788fdd2282ef9ea0253ea5d34c5`）。  
    ![设备 ID 示例](https://github.com/user-attachments/assets/f571e805-315a-4a93-a4da-508475da5797)  
 
@@ -20,7 +20,7 @@
 
 
 #### **第三步：获取激活码**  
-1. 发送邮件后，等待系统回复（通常为几分钟内）。  
+1. 发送邮件后，等待系统回复（通常为10秒钟左右）。  
 2. 查收邮箱，获取包含激活码的邮件（示例：`33OMNSSEORCLR2TAMBQGBOHKMBQGAYVY5JQGAYDEXDVGAYD...`）。  
    ![激活码邮件示例](https://github.com/user-attachments/assets/6dcb738f-8b77-4c8c-a20e-ae706227453d)  
 
