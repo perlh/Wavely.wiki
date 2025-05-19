@@ -1,5 +1,6 @@
 ### **赞赏支持**  
 如需支持开发者，可通过以下赞赏码进行赞赏：  
+<img src="https://github.com/perlh/Wavely/blob/main/imgs/sponsor.jpg" alt="图片描述" width="300" height="200">
 ![Wavely 赞赏码](https://github.com/perlh/Wavely/blob/main/imgs/sponsor.jpg)  
 
 ### **Wavely 注册激活指南**  
