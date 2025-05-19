@@ -1,6 +1,6 @@
 ### **赞赏支持**  
-如需支持开发者，可通过以下链接查看赞赏码：  
-[Wavely 赞赏码](https://github.com/perlh/Wavely/blob/main/imgs/sponsor.jpg)  
+如需支持开发者，可通过以下赞赏码进行赞赏：  
+![Wavely 赞赏码](https://github.com/perlh/Wavely/blob/main/imgs/sponsor.jpg)  
 
 ### **Wavely 注册激活指南**  
 感谢使用 Wavely！以下是完整的注册激活流程，请按步骤操作：  
