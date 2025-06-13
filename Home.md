@@ -2,6 +2,12 @@
 ### **Wavely 注册激活指南**  
 感谢使用 Wavely！以下是完整的注册激活流程，请按步骤操作：  
 
+# 1. 通过网站获取密钥
+密钥获取网址：http://117.72.181.2:12345/
+
+<img width="834" alt="image" src="https://github.com/user-attachments/assets/64abff19-d4d6-4af2-8da5-8f5fe86a10da" />
+
+# 2. 通过邮件获取密钥
 
 #### **第一步：获取设备 ID**  
 1. 打开 Wavely 工具，进入 **「设置」→「关于」** 页面。  
