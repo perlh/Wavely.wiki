@@ -1,6 +1,3 @@
-### **赞赏支持**  
-如需支持开发者，可通过以下赞赏码进行赞赏：  
-<img src="https://github.com/perlh/Wavely/blob/main/imgs/sponsor.jpg" alt="图片描述" width="300" height="300">
 
 ### **Wavely 注册激活指南**  
 感谢使用 Wavely！以下是完整的注册激活流程，请按步骤操作：  
@@ -30,6 +27,10 @@
 2. 在 **「密钥注册」** 栏粘贴获取的激活码，点击 **「更新证书」**。  
 3. 系统提示“注册成功”后，页面将显示有效期（如：`2025-10-08 18:36:39`）。  
    ![激活操作示例](https://github.com/user-attachments/assets/f273c741-2877-454d-a334-1792cd036045)  
+
+### **赞赏支持**  
+如需支持开发者，可通过以下赞赏码进行赞赏：  
+<img src="https://github.com/perlh/Wavely/blob/main/imgs/sponsor.jpg" alt="图片描述" width="300" height="300">
 
 
 ### **注意事项**  
